@@ -1,2 +1,2 @@
 # Geospatial_analytics
-This learning repository contains practical geospatial analytics problems solved using Python
+This repository contains practical geospatial analytics problems solved using Python
